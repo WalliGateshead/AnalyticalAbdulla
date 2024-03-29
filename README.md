@@ -1,5 +1,5 @@
 ### Hi there 👋
-Academic research, research papers, Basic and Applied Research, Research Methodology, Data Analysis, SPSS, AMOS, Atlas, digital creator, AI developer, entrepreneurship networking
+I supervise PhD and Master candidates at Northmind Ltd. Our services include academic supervision across various disciplines, monitoring progress, assistance with rehearsals and defense preparation, and consultation research to take the academic work to the next level.
 
 <!--
 **AnalyticalAbdulla/AnalyticalAbdulla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
