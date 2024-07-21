@@ -1,5 +1,5 @@
-### Hi there 👋
-I supervise PhD and Master candidates at Northmind Ltd. Our services include academic supervision across various disciplines, monitoring progress, assistance with rehearsals and defense preparation, and consultation research to take the academic work to the next level.
+### Oi 👋
+I am a mountain biker, Chief Research Officer, and a School Governor at Bede Community Primary School, located on Old Fold Road in Gateshead..
 
 <!--
 **AnalyticalAbdulla/AnalyticalAbdulla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
