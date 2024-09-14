@@ -1,5 +1,5 @@
 ### Oi 👋
-I am a mountain biker, Chief Research Officer, and a School Governor at Bede Community Primary School, located on Old Fold Road in Gateshead..
+I am Clylist, Chief Research Officer, and School Governor from Northeast England
 
 <!--
 **AnalyticalAbdulla/AnalyticalAbdulla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
