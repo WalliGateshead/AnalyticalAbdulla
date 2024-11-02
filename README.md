@@ -1,5 +1,5 @@
 ### Oi 👋
-I am Clylist, Chief Research Officer, and School Governor from Northeast England
+I am Clylist, a scientist, philosopher, and School Governor from Northeast England!! I am here to build applications for methodological testing.
 
 <!--
 **AnalyticalAbdulla/AnalyticalAbdulla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
