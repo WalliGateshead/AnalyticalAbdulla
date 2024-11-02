@@ -1,5 +1,5 @@
 ### Oi 👋
-I am Clylist, a scientist, philosopher, and School Governor from Northeast England!! I am here to build applications for methodological testing.
+I'm Clylist, a scientist, philosopher, and school governor from Northeast England. I focus on developing applications that provide advanced support in research design and conceptual model development. I am skilled in qualitative, quantitative, and mixed-method approaches, utilizing cutting-edge statistical tools
 
 <!--
 **AnalyticalAbdulla/AnalyticalAbdulla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
