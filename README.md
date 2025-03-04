@@ -1,5 +1,5 @@
 ### Oi 👋
-I'm Clylist, a scientist, philosopher, and school governor hailing from Northeast England. My mission is to develop applications that enhance support in research design and the development of conceptual models. I am proficient in qualitative, quantitative, and mixed-method approaches, utilizing advanced statistical tools. I collaborate with international researchers to maintain high standards of academic quality.
+As an AI developer and academic supervisor based in northeast England, I specialise in creating applications that support research design and conceptual model development. I excel in qualitative, quantitative, and mixed-method approaches, leveraging advanced statistical tools. My work involves collaborating with international researchers to uphold high academic standards
 
 <!--
 **AnalyticalAbdulla/AnalyticalAbdulla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
