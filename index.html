@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capture Your Essence Photography</title>
+  <style>
+    :root {
+      --primary: #1f2937;
+      --accent: #f59e0b;
+      --light: #f8fafc;
+      --muted: #6b7280;
+      --card: #ffffff;
+      --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #f0f4ff 0%, #fdfcfb 35%, #f8f6f2 100%);
+      color: var(--primary);
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 0;
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .pill {
+      padding: 0.6rem 1rem;
+      border-radius: 999px;
+      background: var(--primary);
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: var(--shadow);
+    }
+
+    .pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      align-items: center;
+      gap: 2.5rem;
+      padding: 3rem 0 4rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #fff7ed;
+      color: #c2410c;
+      padding: 0.55rem 0.85rem;
+      border-radius: 999px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      box-shadow: var(--shadow);
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      margin: 0.5rem 0 1rem;
+      line-height: 1.15;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .ghost {
+      border: 2px solid var(--primary);
+      color: var(--primary);
+      background: transparent;
+      padding: 0.6rem 1rem;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .ghost:hover {
+      background: var(--primary);
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 1.75rem;
+      box-shadow: var(--shadow);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    h3 {
+      margin: 0.5rem 0;
+      font-size: 1.15rem;
+    }
+
+    ul {
+      padding-left: 1.1rem;
+      color: var(--muted);
+    }
+
+    .section {
+      padding: 3rem 0;
+    }
+
+    .accent {
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .quote {
+      background: #0f172a;
+      color: white;
+      border-radius: 18px;
+      padding: 2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .quote p {
+      margin: 0.75rem 0 0;
+      color: #cbd5e1;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 2rem 0 3rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #075985;
+      padding: 0.3rem 0.7rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.8rem;
+      margin: 0.2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">Capture Your Essence</div>
+      <a class="pill" href="#contact">Book a session</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="badge">Who we are</span>
+        <h1>We capture your essence with artistry and precision.</h1>
+        <p class="lead">I help you tell the story of your photographic business. Capture life's moments with care by scheduling your photography session with us today. Let our experienced professionals create stunning memories tailored to your unique vision.</p>
+        <div class="cta-group">
+          <a class="pill" href="#contact">Schedule a session</a>
+          <a class="ghost" href="#services">Explore services</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Signature promise</h3>
+        <p class="lead">From the first conversation to final delivery, we focus on your vision, lighting every frame with intention and heart.</p>
+        <div>
+          <span class="tag">Portraits</span>
+          <span class="tag">Branding</span>
+          <span class="tag">Events</span>
+          <span class="tag">Editorial</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="card">
+        <h2>Services crafted for your business</h2>
+        <div class="grid-3">
+          <div>
+            <h3>Brand storytelling</h3>
+            <p class="lead">Purposeful imagery that highlights your personality and positions your brand with confidence.</p>
+            <ul>
+              <li>Studio and on-location options</li>
+              <li>Creative direction and shot lists</li>
+              <li>Fast delivery for campaigns</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Signature portraits</h3>
+            <p class="lead">Refined portraiture that reveals character with flattering light, natural posing, and sharp detail.</p>
+            <ul>
+              <li>Executive headshots</li>
+              <li>Artist and maker features</li>
+              <li>Teams and leadership groups</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Events & launches</h3>
+            <p class="lead">Documentary-style coverage that captures atmosphere, connection, and milestone moments.</p>
+            <ul>
+              <li>Product reveals and openings</li>
+              <li>Workshops and retreats</li>
+              <li>Community celebrations</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="grid-3">
+        <div class="card">
+          <h3>Tailored to your vision</h3>
+          <p class="lead">Every session begins with a creative consult so we understand your goals, audience, and the feelings you want every image to hold.</p>
+        </div>
+        <div class="card">
+          <h3>Precision in every frame</h3>
+          <p class="lead">We blend technical skill with thoughtful composition, making sure lighting, color, and storytelling align with your brand.</p>
+        </div>
+        <div class="card">
+          <h3>Guided, relaxed experience</h3>
+          <p class="lead">Clear direction, gentle coaching, and a collaborative atmosphere help you and your team feel confident and at ease.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="quote">
+        <h2>Let's create images that work as hard as you do.</h2>
+        <p>We are ready to craft a custom session that celebrates your story and showcases your business at its best. Share your ideas and we'll design the shoot together.</p>
+        <div class="cta-group">
+          <a class="pill" href="#contact">Start your brief</a>
+          <a class="ghost" href="#about">Why clients trust us</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="card">
+        <h2>About the studio</h2>
+        <p class="lead">Capture Your Essence is a photography partner dedicated to businesses that value authenticity. We combine strategy with artistry so your visuals resonate with the people you want to reach.</p>
+        <div class="grid-3">
+          <div>
+            <h3 class="accent">Personalized</h3>
+            <p class="lead">A single point of contact guiding you from planning to delivery.</p>
+          </div>
+          <div>
+            <h3 class="accent">Professional</h3>
+            <p class="lead">Consistent quality, clear timelines, and dependable communication.</p>
+          </div>
+          <div>
+            <h3 class="accent">Purposeful</h3>
+            <p class="lead">Every image is crafted to support your brand story and marketing goals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="card">
+        <h2>Schedule your photography session</h2>
+        <p class="lead">Tell us about your business, your vision, and the moments you want to preserve. We'll respond with a tailored concept and timeline.</p>
+        <div class="cta-group">
+          <a class="pill" href="mailto:hello@captureyouressence.com">hello@captureyouressence.com</a>
+          <a class="ghost" href="tel:+1234567890">Call +1 (234) 567-890</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Capture Your Essence Photography — crafted for your business, your story, and the moments that matter most.
+  </footer>
+</body>
+</html>

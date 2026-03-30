@@ -1,17 +1,19 @@
-### Oi 👋
-I am specialised in creating applications that support research design and conceptual model development. My work involves collaborating with international researchers to uphold high academic standards.
+# Capture Your Essence Photography
 
-<!--
-**AnalyticalAbdulla/AnalyticalAbdulla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A single-page website that introduces a photography studio focused on business storytelling, portraits, and events. The page pairs a modern layout with clear calls to action so visitors can book sessions or learn more about the studio's process.
 
-Here are some ideas to get you started:
+## Page sections
+- **Hero:** Immediate positioning, brand promise, and quick actions for booking or exploring services.
+- **Services:** Offerings for brand storytelling, signature portraits, and event coverage.
+- **Approach highlights:** Cards that emphasize a tailored, precise, and guided experience.
+- **Call to action:** Invitation to co-design a session that matches a client's goals.
+- **About & Contact:** Studio philosophy plus direct email and phone links for inquiries.
 
-- 🔭 I’m currently working on ... SPSS, AMOS, Atlas, Python, nvivo,  MATLAB, Stata
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Viewing locally
+Open `index.html` in any modern browser:
+
+```bash
+open index.html
+# or on Linux
+xdg-open index.html
+```
